@@ -1,0 +1,13 @@
+[package]
+name = "nonce-gap-tracker"
+version = "0.1.0"
+edition = "2021"
+authors = ["uazon"]
+description = "Track sequential account nonces from JSONL transactions"
+license = "MIT"
+
+[[bin]]
+name = "nonces"
+path = "src/main.rs"
+
+[dependencies]
